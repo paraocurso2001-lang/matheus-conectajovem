@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bate-papo Gamer | Participe</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #0f0f1a, #1b1b2f);
+      color: white;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* HERO */
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+      color: #00ffd5;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 14px 28px;
+      background: #00ffd5;
+      color: black;
+      font-weight: bold;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.05);
+    }
+
+    /* CARD FORM */
+    .form-section {
+      padding: 60px 20px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card {
+      background: #151525;
+      padding: 40px;
+      border-radius: 14px;
+      width: 100%;
+      max-width: 500px;
+      box-shadow: 0 0 25px rgba(0, 255, 213, 0.2);
+    }
+
+    .card h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #00ffd5;
+    }
+
+    label {
+      display: block;
+      margin-top: 15px;
+      font-size: 0.9rem;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      margin-top: 6px;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      background: #22223a;
+      color: white;
+    }
+
+    textarea {
+      resize: none;
+    }
+
+    button {
+      margin-top: 25px;
+      width: 100%;
+      padding: 14px;
+      background: #00ffd5;
+      border: none;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .success {
+      display: none;
+      margin-top: 15px;
+      text-align: center;
+      color: #00ff88;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      opacity: 0.6;
+      font-size: 0.8rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <section class="hero container">
+    <h1>🎮 Bora falar de Games?</h1>
+    <p>
+      Participe de um bate-papo rápido com outros jogadores!
+      Queremos saber suas opiniões, jogos favoritos e ideias.
+    </p>
+    <a href="#form" class="btn-primary">Quero participar</a>
+  </section>
+
+  <section id="form" class="form-section">
+    <div class="card">
+      <h2>Entrar no bate-papo</h2>
+
+      <form id="chatForm">
+        <label>Nome</label>
+        <input type="text" required />
+
+        <label>Email</label>
+        <input type="email" required />
+
+        <label>Qual seu jogo favorito?</label>
+        <input type="text" required />
+
+        <label>Plataforma principal</label>
+        <select required>
+          <option value="">Selecione</option>
+          <option>PC</option>
+          <option>PlayStation</option>
+          <option>Xbox</option>
+          <option>Mobile</option>
+          <option>Nintendo</option>
+        </select>
+
+        <label>O que você espera do bate-papo?</label>
+        <textarea rows="3"></textarea>
+
+        <button type="submit">Participar agora 🚀</button>
+
+        <div class="success" id="successMsg">
+          ✅ Inscrição enviada! Em breve entraremos em contato.
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Comunidade Gamer • Todos os direitos reservados
+  </footer>
+
+  <script>
+    const form = document.getElementById("chatForm");
+    const success = document.getElementById("successMsg");
+
+    form.addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      success.style.display = "block";
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
